@@ -65,10 +65,10 @@ Changelog = "https://github.com/vamsiramakrishnan/worldloom/blob/main/CHANGELOG.
 Issues = "https://github.com/vamsiramakrishnan/worldloom/issues"
 
 [project.optional-dependencies]
-xlsx = ["openpyxl>=3.1"]
-docx = ["python-docx>=1.1"]
-pdf = ["reportlab>=4.0"]
-pptx = ["python-pptx>=1.0"]
+xlsx = ["openpyxl>=3.1.5"]
+docx = ["python-docx>=1.2.0"]
+pdf = ["reportlab>=5.1.3"]
+pptx = ["python-pptx>=1.0.2"]
 # Explicit, optional image generation. Accepted PNG bytes replay locally;
 # ordinary world generation and narration do not depend on a model SDK.
 visuals = ["google-genai>=2.28,<3", "Pillow>=10.0"]
@@ -102,10 +102,10 @@ embeddings = ["model2vec>=0.6", "huggingface-hub>=0.24"]
 # Every renderer at once — the ordinary way to install the tool rather than
 # the library. `pip install "worldloom[all]"`.
 all = [
-    "openpyxl>=3.1",
-    "python-docx>=1.1",
-    "reportlab>=4.0",
-    "python-pptx>=1.0",
+    "openpyxl>=3.1.5",
+    "python-docx>=1.2.0",
+    "reportlab>=5.1.3",
+    "python-pptx>=1.0.2",
     "mcp>=2.2,<3",
 ]
 # `tools/ingest_*.py` only. Never imported from `src/`: every ingest runs once
@@ -113,7 +113,7 @@ all = [
 # JSON and a user installing the tool carries none of this. Declared so the
 # tables can be rebuilt from their sources rather than trusted.
 ingest = [
-    "openpyxl>=3.1",
+    "openpyxl>=3.1.5",
     "faker>=30.0",
     "babel>=2.14",
     "pycountry>=23.12",
@@ -121,8 +121,8 @@ ingest = [
     "holidays>=0.50",
 ]
 dev = [
-    "pytest>=8.0", "openpyxl>=3.1", "python-docx>=1.1", "reportlab>=4.0",
-    "python-pptx>=1.0", "mcp>=2.2,<3",
+    "pytest>=8.0", "openpyxl>=3.1.5", "python-docx>=1.2.0", "reportlab>=5.1.3",
+    "python-pptx>=1.0.2", "mcp>=2.2,<3",
     # `tests/test_properties.py`. Dev-only and never imported from `src/`: the
     # rest of this project's determinism rests on nothing under `src/` drawing
     # randomness, and Hypothesis draws plenty — seeded, test-side, and
