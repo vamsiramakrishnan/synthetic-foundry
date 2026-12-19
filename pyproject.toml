@@ -142,7 +142,7 @@ dev = [
     # passes `--testmon`. It records which source lines each test executed
     # (`.testmondata`, gitignored) and re-runs only the tests a change can
     # reach. A local speed-up, never a gate: CI runs everything.
-    "pytest-testmon>=2.1",
+    "pytest-testmon>=2.4.2",
 ]
 
 [project.scripts]
