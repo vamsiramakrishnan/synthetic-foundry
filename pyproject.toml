@@ -50,12 +50,12 @@ dependencies = [
     # than an extra because `worldloom validate` runs those checks on every
     # corpus, and a coherence gate that is skipped when an optional package is
     # missing is not a gate.
-    "networkx>=3.2",
+    "networkx>=3.6.1",
     # `worldloom.series` and `worldloom.similarity`. Both use numpy only for
     # elementwise and integer arithmetic, which is bit-identical everywhere;
     # neither performs a matrix product, which is the operation that would not
     # be. Pure-wheel, no compiler, no BLAS requirement at import.
-    "numpy>=1.26",
+    "numpy>=2.4.6",
 ]
 
 [project.urls]
@@ -72,9 +72,9 @@ pptx = ["python-pptx>=1.0"]
 # Explicit, optional image generation. Accepted PNG bytes replay locally;
 # ordinary world generation and narration do not depend on a model SDK.
 visuals = ["google-genai>=2.28,<3", "Pillow>=10.0"]
-polars = ["polars>=0.20"]
-pandas = ["pandas>=2.0"]
-arrow = ["pyarrow>=15.0"]
+polars = ["polars>=2.2.0"]
+pandas = ["pandas>=3.1.2"]
+arrow = ["pyarrow>=26.0.1"]
 # `worldloom mcp` — the readings and gates as tools, spoken over stdio to an
 # agent harness. An extra rather than a core dependency because every other
 # command works without it: the same measurements are reachable through
